@@ -9,6 +9,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  geolocator: ^14.1.2
+  flutter_device_compass: ^2.2.0
+
 
 dev_dependencies:
   flutter_test:
